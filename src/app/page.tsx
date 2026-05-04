@@ -74,27 +74,27 @@ export default function LandingPage() {
       carouselItems={[
         {
           id: "1",
-          imageSrc: "http://img.b2bpic.net/free-photo/business-executives-interacting-with-each-other_1170-1778.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/business-executives-interacting-with-each-other_1170-1778.jpg?_wi=1",
           imageAlt: "Mentoria 1",
         },
         {
           id: "2",
-          imageSrc: "http://img.b2bpic.net/free-photo/group-friends-planning-trip-cafe_23-2148952378.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/group-friends-planning-trip-cafe_23-2148952378.jpg?_wi=1",
           imageAlt: "Mentoria 2",
         },
         {
           id: "3",
-          imageSrc: "http://img.b2bpic.net/free-photo/people-meeting-support-group_23-2151079554.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/people-meeting-support-group_23-2151079554.jpg?_wi=1",
           imageAlt: "Mentoria 3",
         },
         {
           id: "4",
-          imageSrc: "http://img.b2bpic.net/free-photo/shy-cute-brunette-girl-scared-singing-public-standing-with-microphone-looking-nervous_1258-125904.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/shy-cute-brunette-girl-scared-singing-public-standing-with-microphone-looking-nervous_1258-125904.jpg?_wi=1",
           imageAlt: "Mentoria 4",
         },
         {
           id: "5",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-social-media-vlogger-wearing-studio-headset-talking-with-online-listeners-using-livestream-microphone-podcasting-home-living-room-woman-host-recording-production_482257-27634.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-social-media-vlogger-wearing-studio-headset-talking-with-online-listeners-using-livestream-microphone-podcasting-home-living-room-woman-host-recording-production_482257-27634.jpg?_wi=1",
           imageAlt: "Mentoria 5",
         },
         {
@@ -151,7 +151,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/business-executives-interacting-with-each-other_1170-1778.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/business-executives-interacting-with-each-other_1170-1778.jpg?_wi=2",
           imageAlt: "youth technology project",
         },
         {
@@ -172,7 +172,7 @@ export default function LandingPage() {
             },
           ],
           reverse: true,
-          imageSrc: "http://img.b2bpic.net/free-photo/group-friends-planning-trip-cafe_23-2148952378.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/group-friends-planning-trip-cafe_23-2148952378.jpg?_wi=2",
           imageAlt: "youth technology project",
         },
         {
@@ -193,7 +193,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/people-meeting-support-group_23-2151079554.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/people-meeting-support-group_23-2151079554.jpg?_wi=2",
           imageAlt: "youth technology project",
         },
       ]}
@@ -310,7 +310,7 @@ export default function LandingPage() {
           quote: "A mentoria mudou a forma como vejo o meu futuro.",
           tag: "Mentorado",
           avatarSrc: "http://img.b2bpic.net/free-photo/authentic-book-club-scene_23-2150104577.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/business-executives-interacting-with-each-other_1170-1778.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/business-executives-interacting-with-each-other_1170-1778.jpg?_wi=3",
           imageAlt: "youth mentor portrait",
         },
         {
@@ -321,7 +321,7 @@ export default function LandingPage() {
           quote: "O Clube de Debate deu-me confiança para falar em público.",
           tag: "Mentorado",
           avatarSrc: "http://img.b2bpic.net/free-photo/community-young-women-marching-equal-rights_23-2148421955.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/group-friends-planning-trip-cafe_23-2148952378.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/group-friends-planning-trip-cafe_23-2148952378.jpg?_wi=3",
           imageAlt: "youth mentor portrait",
         },
         {
@@ -332,7 +332,7 @@ export default function LandingPage() {
           quote: "Ajudar os jovens a encontrarem o seu caminho é gratificante.",
           tag: "Mentor",
           avatarSrc: "http://img.b2bpic.net/free-photo/woman-carries-yoga-mat-rests-after-training-concentrated-into-distance-wears-sweatshirt-poses-healthy-lifestyle-wellbeing-concept_273609-56249.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/people-meeting-support-group_23-2151079554.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/people-meeting-support-group_23-2151079554.jpg?_wi=3",
           imageAlt: "youth mentor portrait",
         },
         {
@@ -343,7 +343,7 @@ export default function LandingPage() {
           quote: "O Espaço Seguro foi crucial para o meu desenvolvimento emocional.",
           tag: "Mentorado",
           avatarSrc: "http://img.b2bpic.net/free-photo/portrait-young-confident-businessman-wearing-glasses_158595-5355.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/shy-cute-brunette-girl-scared-singing-public-standing-with-microphone-looking-nervous_1258-125904.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/shy-cute-brunette-girl-scared-singing-public-standing-with-microphone-looking-nervous_1258-125904.jpg?_wi=2",
           imageAlt: "youth mentor portrait",
         },
         {
@@ -354,7 +354,7 @@ export default function LandingPage() {
           quote: "Fazer parte desta comunidade é um privilégio.",
           tag: "Mentor",
           avatarSrc: "http://img.b2bpic.net/free-photo/life-after-covid-freedom-concept_23-2149068459.jpg",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-social-media-vlogger-wearing-studio-headset-talking-with-online-listeners-using-livestream-microphone-podcasting-home-living-room-woman-host-recording-production_482257-27634.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/portrait-social-media-vlogger-wearing-studio-headset-talking-with-online-listeners-using-livestream-microphone-podcasting-home-living-room-woman-host-recording-production_482257-27634.jpg?_wi=2",
           imageAlt: "youth mentor portrait",
         },
       ]}
